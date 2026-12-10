@@ -35,7 +35,7 @@ info = {
      'BLUETOOTH',
      'CRYPTO','SHA256','SHA512',
      'AES',
-     'NFC',,
+     'NFC',
      'FILESYSTEM'
    ],
    'makefile' : [
