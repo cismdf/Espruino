@@ -33,15 +33,13 @@ info = {
    'optimizeflags' : '-Os',
    'libraries' : [
      'BLUETOOTH',
-     #'NET',
      'GRAPHICS',
-     'CRYPTO','SHA256',#'SHA512',
+     'CRYPTO',
+     'SHA256',
+     'SHA512',
      'AES',
      'NFC',
-     'NEOPIXEL',
-     'JIT'
-     #'FILESYSTEM'
-     #'TLS'
+     'FILESYSTEM'
    ],
    'makefile' : [
      'DEFINES+=-DESPR_OFFICIAL_BOARD', # Don't display the donations nag screen
